@@ -1,0 +1,18 @@
+{
+  "appId": "com.studynotes.app",
+  "appName": "Study Notes",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "Preferences": {
+      "group": "StudyNotesApp"
+    },
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#3b82f6",
+      "showSpinner": false
+    }
+  }
+}
